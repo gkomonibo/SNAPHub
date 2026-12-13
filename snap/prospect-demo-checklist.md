@@ -1,4 +1,4 @@
-# Riley: 5-minute prospect demo checklist
+# SNAP: 5-minute prospect demo checklist
 
 Use this before every pitch so the prospect texts "their own" assistant.
 
@@ -6,12 +6,12 @@ Use this before every pitch so the prospect texts "their own" assistant.
 
 1. **Pick the demo agent** for their industry in n8n (Personal project, Agents):
    - Dental: Dental Front Desk Demo (published)
-   - HVAC and plumbing: Riley Demo - HVAC and Plumbing
-   - Med spa: Riley Demo - Med Spa
-   - Chiropractic and PT: Riley Demo - Chiropractic and PT
-   - Vet clinic: Riley Demo - Vet Clinic
-   - Property management: Riley Demo - Property Management
-   - Injury law intake: Riley Demo - Injury Law Intake
+   - HVAC and plumbing: SNAP Demo - HVAC and Plumbing
+   - Med spa: SNAP Demo - Med Spa
+   - Chiropractic and PT: SNAP Demo - Chiropractic and PT
+   - Vet clinic: SNAP Demo - Vet Clinic
+   - Property management: SNAP Demo - Property Management
+   - Injury law intake: SNAP Demo - Injury Law Intake
 2. **Pull their public facts** from their website or Google listing: business name, hours, top 4 to 6 services, address, main phone, and one or two things people ask about (new patients, service area, free consults).
 3. **Edit only the BUSINESS FACTS block** in the agent's instructions. Never touch CORE RULES.
    - Also update the phone number in core rule 6 (the STOP reply).
@@ -37,7 +37,7 @@ Use this before every pitch so the prospect texts "their own" assistant.
 
 ## Going live for a signed client
 
-1. Copy **Riley Master Template** (never edit the template itself).
+1. Copy **SNAP Master Template** (never edit the template itself).
 2. Fill in BUSINESS FACTS and INDUSTRY RULES from the matching demo.
 3. Create a new data table "Requests - [Client]" and point log_request at it.
 4. Replace get_open_slots with their real calendar, or keep the request log and let the front desk book by hand.
