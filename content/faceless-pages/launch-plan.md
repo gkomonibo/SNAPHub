@@ -56,6 +56,44 @@ and the weakest advertiser demand.
 
 ---
 
+## 2b. Perspective: whose eyes the audience is looking through
+
+Every page comes from a Black creator who is pro-Black and pro-diaspora.
+Not every post is about Black people, but the audience should always feel
+whose lens they're looking through. That shows up in how a story is told,
+not in a label on every post.
+
+**How it shows on every page:**
+1. **Who gets centered.** When a story has Black or diaspora figures in it,
+   they are main characters, not footnotes. When a story has none, it's
+   worth one line asking who was left out and why.
+2. **"We" and "our" where it's ours.** Black history, Black music and Black
+   athletes are spoken about from inside the family, with pride and honest
+   criticism.
+3. **Diaspora, not just America.** Connect the story across Africa, the
+   Caribbean, Latin America, the UK and the US whenever there's a real link.
+4. **Commentary in the closer.** Most posts tell the story straight; the
+   last slide or last 10 seconds of a reel carries the take: what this says
+   about power, ownership, access or respect, then and now.
+5. **Whose sources.** Quote and credit Black scholars, journalists and
+   historians wherever they've done the work.
+6. **A shared visual mark.** Use the Sankofa symbol from the Akan Adinkra
+   symbols ("go back and get it") as a small signature on every page. It
+   literally means the sports and history formula: learn from the past to
+   understand today.
+7. **Celebration and critique both.** Pride without pretending, and
+   criticism without punching down. No stereotype humor, no caricature.
+
+**Reach trade-off to know about:** Instagram counts posts "likely to mention
+governments, elections, or social topics that affect a group of people" as
+political content, and by default doesn't recommend it to non-followers.
+A post that is all commentary can lose Explore and Reels reach. Putting the
+story first and the commentary in the closer keeps most posts in normal
+recommendations while still making the point. Save the full commentary posts
+for moments that deserve them, knowing they'll travel mostly through shares.
+
+---
+
 ## 3. The five pages
 
 ### Business
@@ -69,6 +107,10 @@ and the weakest advertiser demand.
 - **Look:** black and off-white, one accent color (electric green),
   condensed bold headline font
 - **Voice:** practical, a little blunt, shows the work
+- **Commentary angle:** Black ownership and access to capital; Black
+  business history from Maggie Walker's bank (1903) to Greenwood; diaspora
+  builders (Lagos and Nairobi tech, Nollywood); cooperative economics; AI
+  and automation as a tool for owners who were shut out of the old ways in
 - **Giveaway idea (optional, per post):** the 7-prompt pack (already written). **Keyword: PROMPTS**
 - **Money:** AI tool affiliate links, the prompt pack as a paid
   upgrade later, and Rakim agency clients (send business owners to the
@@ -86,6 +128,10 @@ and the weakest advertiser demand.
   screwed era), vinyl and liner note textures, typewriter font for lyrics
 - **Voice:** a fan who reads liner notes; respects the craft, explains it
   plainly
+- **Commentary angle:** ownership of masters and publishing; who profits
+  from the culture versus who creates it; the diaspora roots and branches
+  of the music (Kool Herc's Jamaican sound system roots, dancehall,
+  Afrobeats, UK grime and drill); the South getting its respect
 - **Giveaway idea (optional, per post):** "The Crate: 25 tracks and the records they sampled,"
   a listening guide with streaming links. **Keyword: CRATE**
 - **Money:** Gifts on reels from 500 followers, vinyl and book affiliate
@@ -104,6 +150,9 @@ and the weakest advertiser demand.
 - **Look:** sepia and ink, archival photos from public domain collections
   (Library of Congress, Wikimedia Commons), serif headline font
 - **Voice:** a storyteller with receipts; every post ends with the source
+- **Commentary angle:** the stories textbooks skipped, Black and diaspora
+  history all year (the Haitian Revolution, Mansa Musa, Juneteenth in
+  Galveston), and for every other story, whose version got written down
 - **Giveaway idea (optional, per post):** "The Vault: 10 true stories they didn't teach you," a
   short PDF with sources. **Keyword: VAULT**
 - **Money:** book affiliate links (each story has a book behind it),
@@ -135,6 +184,13 @@ and the weakest advertiser demand.
   and timelines instead of photos
 - **Voice:** a deep, unhurried narrator who loves the game. Builds tension,
   lets a stat land, ends on a line worth repeating
+- **Commentary angle:** the athletes who paid for progress (Earl Lloyd,
+  Fritz Pollard, Doug Williams, Spencer Haywood's fight with the NBA,
+  Muhammad Ali refusing the draft); who owns teams and who coaches them
+  (the Rooney Rule and what it did and didn't change); the African and
+  diaspora pipeline (Hakeem Olajuwon, Joel Embiid, Giannis Antetokounmpo's
+  Nigerian roots; Kamaru Usman, Israel Adesanya and Francis Ngannou in MMA);
+  Black athletes using their platform, then and now
 - **Reels:** your own voiceover (or an AI voice with the AI label on),
   slow push-ins on illustrations, an orchestral or drum-driven track from
   Instagram's music library, captions on screen
@@ -152,20 +208,27 @@ and the weakest advertiser demand.
 ### Politics
 
 - **Name ideas:** Plain Civics, How It Passed, The Bill Tracker
-- **Positioning:** what your government actually did this week, explained
-  without picking a side.
-- **Bio:** What government did this week, in plain English. No sides, just sources.
+- **Positioning:** what government actually did this week and what it
+  means for Black communities here and across the diaspora. Pro-Black,
+  not party-line.
+- **Bio:** What government did this week, in plain English, from a Black perspective. No party line. Sources always.
 - **Pillars:** bills explained · how government works · your local
   government · myth versus the actual text
 - **Look:** clean white and navy, document-style layouts, highlighted
   quotes from the actual bill or ruling
 - **Voice:** a calm civics teacher; quotes primary sources, no insults
+- **Commentary angle:** voting rights and redistricting; policing and
+  courts; wealth, housing and lending laws; US policy toward Africa and
+  the Caribbean; holding every party to what it delivered, measured by
+  the text and the results
 - **Giveaway idea (optional, per post):** "The Brief," a weekly one-page summary of what
   Congress and the courts did. **Keyword: BRIEF**
 - **Money:** newsletter sponsorships once the email list grows. Expect
   this page to earn last
-- **Watch out:** nonpartisan is the strategy, not just a style. It keeps
-  the page out of moderation fights and lets both sides share it
+- **Watch out:** pro-Black, not partisan, is the strategy. Judge each party
+  by what it delivered, quote the actual text, and never fake a quote or a
+  number. It keeps the page credible and out of moderation fights. Expect
+  this page to get the least Explore reach of the five (see section 2b)
 
 ---
 
@@ -303,4 +366,5 @@ can't take away, so use giveaways on the posts that earn them.
 - AP News, Instagram's default limit on political content: https://apnews.com/article/instagram-political-content-controls-no-limits-tech-tip-38261d957f0c56893de6135a13ac442e
 - Instagram Help Center, Subscriptions eligibility: https://help.instagram.com/478012211024479
 - Instagram monetization thresholds summary (Gifts 500, Creator Marketplace 1,000, Subscriptions 10,000): https://www.post2all.com/blog/instagram-monetization-requirements
+- Time, Meta's definition of political content (includes social topics): https://time.com/6960587/meta-instagram-political-content-limit-off-setting-default/
 - Instagram unoriginal content changes: https://www.duupflow.com/blog/instagram-unoriginal-content-rule
