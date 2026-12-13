@@ -20,7 +20,7 @@ Scored 1 to 5 (5 is best). "Reach risk" is scored so that 5 means low risk.
 | Business | 5 | 5 | 5 | 5 (AI, automation, agency) | 5 | 4 | **29** |
 | Hip hop | 5 | 3 | 3 | 5 (poetry, culture, Houston) | 5 | 3 | **24** |
 | History | 4 | 3 | 4 (books) | 3 | 5 | 5 | **24** |
-| Sports | 5 | 4 | 3 | 3 (fantasy football) | 5 | 3 | **23** |
+| Sports | 5 | 4 | 3 | 3 (storytelling, culture) | 5 | 3 | **23** |
 | Politics | 4 | 2 | 2 | 2 | 5 | 1 | **16** |
 
 **Launch order:** Business and Hip hop in month 1, History in month 2,
@@ -111,22 +111,43 @@ and the weakest advertiser demand.
 
 ### Sports
 
-- **Name ideas:** Box Score Lab, Overtime Ledger, The Stat Sheet
-- **Positioning:** the numbers behind the game, explained so a casual fan
-  wins the argument.
-- **Bio:** The stats behind the game, made simple.
-- **Pillars:** one stat that explains a game · fantasy football start and
-  sit · rules most fans get wrong · great plays told as stories
-- **Look:** scoreboard style, dark navy with bright team-neutral colors,
-  big numbers
-- **Voice:** a smart friend at the sports bar; strong takes backed by a
-  number
-- **Giveaway idea (optional, per post):** a weekly fantasy football start and sit cheat sheet
-  during the season (fits your fantasy work). **Keyword: SHEET**
-- **Money:** fantasy and sports app affiliates, Gifts, sponsored posts.
-  Skip sportsbook promotions: betting ads have age and state rules
-- **Watch out:** no league footage or broadcast clips; leagues issue
-  takedowns fast
+- **Style inspiration:** the cinematic, story-first feel of NFL Films and
+  ESPN's 30 for 30. Inspiration only: never use their names, logos, music or
+  footage, and never imply a connection to them.
+- **Sports:** football and basketball first, with MMA and UFC as a regular
+  third lane (about 1 post in 5).
+- **Name ideas:** Echoes of the Game, Hardwood to Gridiron, The Long Season
+- **Positioning:** the great stories in football, basketball and MMA
+  history, and what they explain about the game you watch today.
+- **Bio:** The stories that built the game, and why they still matter. Football, hoops, fight night.
+- **Pillars:**
+  - **Then and now:** a historic moment, then the line it draws to today
+    (the 1985 Bears' 46 defense and how defenses disguise pressure now)
+  - **The legends:** the person behind a famous moment, told as a story
+  - **Rivalries:** teams, players and fighters who defined an era
+  - **How the game changed:** rule changes and inventions that shaped today
+    (the forward pass, the 3-point line, the unified MMA rules)
+- **Story formula for every post:** cold open on the moment, rewind to who
+  they were, the turning point, then "and that's why, today..." to land
+  the connection to the current game.
+- **Look:** cinematic. Black, deep gold and film grain; big serif titles
+  like a movie card; letterboxed frames; illustrated scenes, play diagrams
+  and timelines instead of photos
+- **Voice:** a deep, unhurried narrator who loves the game. Builds tension,
+  lets a stat land, ends on a line worth repeating
+- **Reels:** your own voiceover (or an AI voice with the AI label on),
+  slow push-ins on illustrations, an orchestral or drum-driven track from
+  Instagram's music library, captions on screen
+- **Giveaway idea (optional, per post):** "The Tape: 10 classic games every
+  fan should watch, and where to stream them." **Keyword: TAPE**
+- **Money:** Gifts on reels, sports book and biography affiliate links,
+  sponsorships from streaming services, sports apps and documentary
+  makers. Skip sportsbook promotions: betting ads have age and state rules
+- **Watch out:** the NFL, NBA and UFC take down footage fast, and UFC is
+  especially aggressive. No game clips, broadcast audio, or press and
+  league photos. Tell the story with narration, illustrations, diagrams
+  and on-screen text. No realistic AI images of real athletes; stylized
+  illustration only
 
 ### Politics
 
@@ -188,17 +209,19 @@ Every fact must be verified before posting; these are topics, not scripts.
 9. Cher Ami, the pigeon that saved 194 soldiers
 10. Greenwood, Tulsa: Black Wall Street and 1921
 
-**Sports**
-1. One stat that predicts NFL playoff teams better than record
-2. Why the 3-point shot changed basketball, in one chart
-3. Fantasy start and sit: week [X]
-4. 5 rules most fans get wrong
-5. The greatest comeback you never saw, told play by play
-6. What "expected points added" means in 60 seconds
-7. The math behind going for it on fourth down
-8. Underrated player of the week, with the number that proves it
-9. How salary caps actually work
-10. The longest streaks in sports and why they ended
+**Sports** (football, basketball, MMA)
+1. Wilt's 100-point game (1962): no TV footage exists. Then: today's 60 and 70-point nights
+2. The Immaculate Reception (1972) and the argument that still shapes instant replay
+3. UFC 1 (1993): Royce Gracie and why every fighter now trains jiu-jitsu
+4. The 1985 Bears' 46 defense, and how today's defenses disguise the blitz
+5. The NBA added the 3-point line in 1979. Then Steph Curry built the game around it
+6. Griffin vs. Bonnar (2005): the fight that saved the UFC
+7. The forward pass became legal in 1906. Today's passing game, in one story
+8. Magic and Bird: the rivalry that rescued the NBA in the 1980s
+9. Bill Walsh's West Coast offense and the quick passing game every team runs now
+10. Jordan's "Flu Game" (1997 Finals): the legend, the debate, and load management today
+11. The Helmet Catch: how the Giants ended the Patriots' perfect season
+12. Ali vs. Inoki (1976): the strange fight that predicted MMA
 
 **Politics**
 1. How a bill becomes law, the real version
