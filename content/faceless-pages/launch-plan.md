@@ -94,6 +94,110 @@ for moments that deserve them, knowing they'll travel mostly through shares.
 
 ---
 
+## 2c. Voice guide: the Black Genes register
+
+The tone reference is the Black Genes section of the Kolor Wheel poetry
+book. This guide pulls out how those poems work so the pages can sound like
+the same writer. It's a guide to feel and technique. Don't lift lines from
+the book into posts; write new ones that use the same moves.
+
+**What Black Genes sounds like (compared with Blue Genes):** Blue Genes is
+warm and romantic. Black Genes is prosecutorial: it reads like an opening
+argument against a system, from someone who has done the reading and is not
+asking permission. It's angry with a vocabulary, not angry with volume, and
+it usually ends by pointing forward (who's next, what we do, what we keep).
+
+### The moves
+
+1. **The split-word cold open.** Two words that sound alike or share
+   letters, stopped with periods, then the connection explained. In the
+   book: "Culture. Ulcer." and "Crash. Burn." Also history and hysteria,
+   prism and prison. On a page, this is the hook.
+2. **Rhyme chains on big words.** Three or four multisyllable rhymes in a
+   row that build pressure (deprive, connive, contrive, alive; urbanity,
+   profanity, inanity, insanity). In a caption or voiceover, use one chain,
+   not five.
+3. **High vocabulary next to everyday references.** Epigenetics and
+   pseudoscientific sit next to gold teeth, Pokeballs, CapCom and the NBA.
+   That mix is the signature: scholar and the block in the same sentence.
+4. **Name the system, not just the incident.** The poems connect events
+   into a machine: slavery ends, so incarceration picks up the job; starve
+   the brain, then raise the tuition. Every commentary closer should do
+   this: show the mechanism.
+5. **The lineage roll call.** Garvey, King, Assata, Dorothy Height. The
+   poems ask who the next one is. Pages can end the same way: who carries
+   this forward now?
+6. **Questions that put the reader on trial.** "Who's allowed to run this
+   race?" A closing question that makes the audience answer it in the
+   comments is good writing and good for engagement.
+7. **The closing aphorism.** Each poem lands on a line meant to be
+   remembered. Every post should have one: short, quotable, a turn on the
+   image the post built.
+8. **Critique from inside the family.** The book doesn't only point out.
+   It names colorism, pop culture swallowing cultural identity, and the
+   writer's own shortcomings. That honesty is what makes the outward
+   critique believable.
+9. **Faith as a lens, not a sermon.** Lost in Color places faith inside
+   the culture (a Black Jesus on the shoulder). It can show up, rarely, as
+   texture.
+10. **Backronyms.** W.O.K.E. (Warden of Kritical Enlightenment). Good for
+    series names and giveaway keywords.
+
+### How to translate poetry to a feed
+
+- **Poet at the edges, reporter in the middle.** Hook and closer carry the
+  Black Genes voice. The body tells the story in plain, clear sentences
+  with dates, names and sources. A whole reel at poem density loses people.
+- **One wordplay pair per post.** More than that reads like a bit.
+- **Aim at systems, institutions and decisions, not at a race of people.**
+  The book's language goes after whiteness directly in places. That works
+  in a book. On Instagram, the same lines get flagged as hate speech or
+  quietly lose reach, and they hand critics an easy way to dismiss the
+  page. Naming the policy, the owner, the league office or the law keeps
+  the same edge and survives the algorithm.
+- **"We" and "our"** stays, per section 2b.
+
+### Sample hooks and closers (new lines in that register)
+
+**Business**
+- Hook: "Equity. Equality. Same root, different ending, different outcome."
+- Hook: "They taught us to chase the check. Nobody taught us to own the bank
+  that clears it."
+- Closer: "Wealth doesn't trickle down. It gets passed down. Start the
+  passing."
+
+**Hip hop**
+- Hook: "Sample. Example. One gets paid, one gets made."
+- Hook: "The beat was borrowed. The pain was not."
+- Closer: "They bought the sound and left the block. The block still owns
+  the rhythm."
+
+**History**
+- Hook: "They didn't lose these records. They filed them where you'd never
+  look."
+- Hook: "Erased isn't the same as ended."
+- Closer: "Buried history doesn't stay down. It waits for somebody with a
+  shovel. Here's yours."
+
+**Sports**
+- Hook: "Drafted. Grafted. One means chosen. The other means attached to
+  somebody else's tree."
+- Hook: "He was ahead of his time. Time just wasn't ready to pay him."
+- Closer: "The jerseys change every decade. The question doesn't: who owns
+  the team the players carry?"
+
+**Politics**
+- Hook: "Policy. Police. See. Read the bill and you'll see who it was
+  written to watch."
+- Hook: "Every law has an author. Most of them never met us."
+- Closer: "Voting is the receipt, not the purchase. Pressure is a habit,
+  not a holiday."
+
+**Diaspora tie-in (any page)**
+- "Lagos, Kingston, Houston. Same drum, different accent."
+
+---
+
 ## 3. The five pages
 
 ### Business
