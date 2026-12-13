@@ -107,16 +107,24 @@ argument against a system, from someone who has done the reading and is not
 asking permission. It's angry with a vocabulary, not angry with volume, and
 it usually ends by pointing forward (who's next, what we do, what we keep).
 
+**Priority order for every post:** the message first, then diction (the
+exact right word), then lexicon (the vocabulary that tells you who's
+talking). Rhyme is optional. Use it only when it makes the line hit
+harder; never bend a sentence or pick a weaker word to get one.
+
 ### The moves
 
 1. **The split-word cold open.** Two words that sound alike or share
    letters, stopped with periods, then the connection explained. In the
    book: "Culture. Ulcer." and "Crash. Burn." Also history and hysteria,
    prism and prison. On a page, this is the hook.
-2. **Rhyme chains on big words.** Three or four multisyllable rhymes in a
-   row that build pressure (deprive, connive, contrive, alive; urbanity,
-   profanity, inanity, insanity). In a caption or voiceover, use one chain,
-   not five.
+2. **Precise, weighted words.** The poems pick the word with the most
+   charge: nescient instead of unaware, subjugation instead of control,
+   reprobate, eviscerated, besiegement, archetypal. Choose the word that
+   names exactly what happened, then make sure the sentence around it is
+   clear enough that a reader who doesn't know it still gets the meaning.
+   (The poems also chain rhymes; on the pages that's optional, not a
+   requirement.)
 3. **High vocabulary next to everyday references.** Epigenetics and
    pseudoscientific sit next to gold teeth, Pokeballs, CapCom and the NBA.
    That mix is the signature: scholar and the block in the same sentence.
@@ -148,7 +156,12 @@ it usually ends by pointing forward (who's next, what we do, what we keep).
 - **Poet at the edges, reporter in the middle.** Hook and closer carry the
   Black Genes voice. The body tells the story in plain, clear sentences
   with dates, names and sources. A whole reel at poem density loses people.
-- **One wordplay pair per post.** More than that reads like a bit.
+- **No forced rhyme.** Plain, precise sentences beat a rhyme that weakens
+  the point. One wordplay pair per post at most; more reads like a bit.
+- **Build a page lexicon.** Each page keeps a short list of its own words
+  (for example: ownership, leverage, equity for Business; extraction,
+  erasure, containment for Politics and History). Repeated across posts,
+  those words become the voice people recognize.
 - **Aim at systems, institutions and decisions, not at a race of people.**
   The book's language goes after whiteness directly in places. That works
   in a book. On Instagram, the same lines get flagged as hate speech or
@@ -167,7 +180,7 @@ it usually ends by pointing forward (who's next, what we do, what we keep).
   passing."
 
 **Hip hop**
-- Hook: "Sample. Example. One gets paid, one gets made."
+- Hook: "Every sample has an owner. Ask who got the check."
 - Hook: "The beat was borrowed. The pain was not."
 - Closer: "They bought the sound and left the block. The block still owns
   the rhythm."
