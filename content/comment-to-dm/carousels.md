@@ -1,8 +1,9 @@
 # Comment to DM: two carousels
 
-Both posts run on one n8n workflow, **IG Comment to DM (PROMPTS + RAKIM)**.
-Someone comments the keyword, Instagram sends them one private DM, and the
-comment is logged in the **IG Comment DMs** data table.
+Both posts run on one n8n workflow, **IG Comment to DM (Giveaways)**. Each
+giveaway is a row in the **IG Giveaways** data table; set it to active when
+the post goes up. Someone comments the keyword, Instagram sends them one
+private DM, and the comment is logged in the **IG Comment DMs** data table.
 
 | Post | Keyword | What the DM sends | Goal |
 |---|---|---|---|
@@ -57,7 +58,7 @@ a random shock photo.
 
 **Hashtags (3 to 5):** pick from your niche, plus #contentcreation #facelesscontent #aitools
 
-**DM (already in the workflow):**
+**DM (already in the IG Giveaways table):**
 > Here's the prompt pack you asked for: [PROMPT PACK LINK]
 >
 > Start with prompt 1. It plans a full month of posts in about 10 minutes. Reply here and tell me what it made for you.
@@ -130,7 +131,7 @@ managers and injury law firms.
 >
 > Built for dental, HVAC, med spas, chiro, vet clinics, property managers and law firms.
 
-**DM (already in the workflow):**
+**DM (already in the IG Giveaways table):**
 > Here's the 60-second demo of Rakim, the AI front desk that texts back every missed call: [DEMO VIDEO LINK]
 >
 > Want one set up for your business? Grab 15 minutes here: [BOOKING LINK]
@@ -143,14 +144,14 @@ Keep it under 60 seconds.
 
 ## Before either post goes live
 
-1. **Fill in the links** in the two DM Text nodes: prompt pack page, demo video, booking link.
+1. **Fill in the links** in the dm_text of the PROMPTS and RAKIM rows in IG Giveaways: prompt pack page, demo video, booking link. Set **active** to true on the row when its post goes up.
 2. **Instagram account:** must be a Professional account (Business or Creator).
 3. **Meta app:** at developers.facebook.com, create an app using Instagram API
    with Instagram Login and add your Instagram account. It needs these permissions:
    `instagram_business_basic`, `instagram_business_manage_comments`,
    `instagram_business_manage_messages`.
 4. **Access token:** generate one for your account in the app dashboard. In
-   n8n, open the **Instagram Access Token** credential on the Send Private Reply
+   n8n, open the **Instagram Token: Business** credential on the Send DM: Business
    node and paste it there (not in chat). Long-lived tokens expire after about
    60 days, so set a reminder to refresh it.
 5. **Verify token:** make up a random phrase and replace

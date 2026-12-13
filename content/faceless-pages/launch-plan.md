@@ -1,8 +1,10 @@
 # Five Faceless Instagram Pages: Launch Plan
 
 Business, sports, hip hop, politics and history. Each page is its own
-Instagram account with its own free lead magnet, delivered by the
-comment-to-DM workflow, and its own email list.
+Instagram account. Giveaways are optional and per post: when a post
+ends with "Comment [KEYWORD]", you switch that keyword on in the IG
+Giveaways table and the comment-to-DM workflow handles the rest. Most
+posts won't have one.
 
 Facts checked December 2026 (sources at the bottom). Handles below are
 ideas only; availability has not been checked.
@@ -61,13 +63,13 @@ and the weakest advertiser demand.
 - **Name ideas:** The Leverage Desk, Quiet Operator, Small Shop Big Systems
 - **Positioning:** AI tools and simple systems that save small business
   owners and creators hours every week.
-- **Bio:** AI tools and systems for small businesses. Real setups, no hype. Comment PROMPTS on any post for the free pack.
+- **Bio:** AI tools and systems for small businesses. Real setups, no hype.
 - **Pillars:** AI tools that do real work · automation breakdowns · money
   math for small businesses · behind the scenes of building an agency
 - **Look:** black and off-white, one accent color (electric green),
   condensed bold headline font
 - **Voice:** practical, a little blunt, shows the work
-- **Lead magnet:** the 7-prompt pack (already written). **Keyword: PROMPTS**
+- **Giveaway idea (optional, per post):** the 7-prompt pack (already written). **Keyword: PROMPTS**
 - **Money:** AI tool affiliate links, the prompt pack as a paid
   upgrade later, and Rakim agency clients (send business owners to the
   RAKIM demo)
@@ -77,14 +79,14 @@ and the weakest advertiser demand.
 - **Name ideas:** Third Coast Archive, Sample Theory, Liner Notes Daily
 - **Positioning:** the stories, samples and wordplay behind hip hop, with
   a Houston and Southern lean.
-- **Bio:** The stories behind the songs. Samples, wordplay, Southern roots. Comment CRATE for the free listening guide.
+- **Bio:** The stories behind the songs. Samples, wordplay, Southern roots.
 - **Pillars:** sample breakdowns · bar-by-bar wordplay · Houston and
   Southern rap history · album anniversaries
 - **Look:** warm purple and gold (a nod to Houston's chopped and
   screwed era), vinyl and liner note textures, typewriter font for lyrics
 - **Voice:** a fan who reads liner notes; respects the craft, explains it
   plainly
-- **Lead magnet:** "The Crate: 25 tracks and the records they sampled,"
+- **Giveaway idea (optional, per post):** "The Crate: 25 tracks and the records they sampled,"
   a listening guide with streaming links. **Keyword: CRATE**
 - **Money:** Gifts on reels from 500 followers, vinyl and book affiliate
   links, sponsored posts from independent artists (labeled as paid)
@@ -96,13 +98,13 @@ and the weakest advertiser demand.
 - **Name ideas:** Footnote Files, The Untaught Hour, Dust Jacket
 - **Positioning:** true stories your history class skipped, told in 60
   seconds.
-- **Bio:** The history class skipped these. True stories, sources in the caption. Comment VAULT for 10 more.
+- **Bio:** The history class skipped these. True stories, sources in the caption.
 - **Pillars:** untold people · strange true events · Texas and Black
   history · "it happened on this day"
 - **Look:** sepia and ink, archival photos from public domain collections
   (Library of Congress, Wikimedia Commons), serif headline font
 - **Voice:** a storyteller with receipts; every post ends with the source
-- **Lead magnet:** "The Vault: 10 true stories they didn't teach you," a
+- **Giveaway idea (optional, per post):** "The Vault: 10 true stories they didn't teach you," a
   short PDF with sources. **Keyword: VAULT**
 - **Money:** book affiliate links (each story has a book behind it),
   Gifts, sponsorships from history podcasts and documentary apps
@@ -112,14 +114,14 @@ and the weakest advertiser demand.
 - **Name ideas:** Box Score Lab, Overtime Ledger, The Stat Sheet
 - **Positioning:** the numbers behind the game, explained so a casual fan
   wins the argument.
-- **Bio:** The stats behind the game, made simple. Comment SHEET for the free weekly fantasy cheat sheet.
+- **Bio:** The stats behind the game, made simple.
 - **Pillars:** one stat that explains a game · fantasy football start and
   sit · rules most fans get wrong · great plays told as stories
 - **Look:** scoreboard style, dark navy with bright team-neutral colors,
   big numbers
 - **Voice:** a smart friend at the sports bar; strong takes backed by a
   number
-- **Lead magnet:** a weekly fantasy football start and sit cheat sheet
+- **Giveaway idea (optional, per post):** a weekly fantasy football start and sit cheat sheet
   during the season (fits your fantasy work). **Keyword: SHEET**
 - **Money:** fantasy and sports app affiliates, Gifts, sponsored posts.
   Skip sportsbook promotions: betting ads have age and state rules
@@ -131,13 +133,13 @@ and the weakest advertiser demand.
 - **Name ideas:** Plain Civics, How It Passed, The Bill Tracker
 - **Positioning:** what your government actually did this week, explained
   without picking a side.
-- **Bio:** What government did this week, in plain English. No sides, just sources. Comment BRIEF for the weekly one-pager.
+- **Bio:** What government did this week, in plain English. No sides, just sources.
 - **Pillars:** bills explained · how government works · your local
   government · myth versus the actual text
 - **Look:** clean white and navy, document-style layouts, highlighted
   quotes from the actual bill or ruling
 - **Voice:** a calm civics teacher; quotes primary sources, no insults
-- **Lead magnet:** "The Brief," a weekly one-page summary of what
+- **Giveaway idea (optional, per post):** "The Brief," a weekly one-page summary of what
   Congress and the courts did. **Keyword: BRIEF**
 - **Money:** newsletter sponsorships once the email list grows. Expect
   this page to earn last
@@ -228,12 +230,12 @@ Every fact must be verified before posting; these are topics, not scripts.
 
 | Weeks | Do this |
 |---|---|
-| 1 | Create Business and Hip hop accounts (Creator type for Hip hop). Bios, profile images, 9 launch posts each scheduled. Build the CRATE guide. |
-| 2 to 4 | Post 4 a week on both. Turn on comment-to-DM for PROMPTS and CRATE. Reply to every comment in the first hour. |
-| 5 | Review: which formats saved and shared best? Create History. Build the VAULT PDF. |
-| 6 to 8 | 3 pages live. Start email newsletters for Business and Hip hop (one email a week, sent to the DM signups). |
+| 1 | Create Business and Hip hop accounts (Creator type for Hip hop). Bios, profile images, 9 launch posts each scheduled. |
+| 2 to 4 | Post 4 a week on both. Run your first giveaway post on Business (PROMPTS). Reply to every comment in the first hour. |
+| 5 | Review: which formats saved and shared best? Create History. |
+| 6 to 8 | 3 pages live. If giveaway posts are collecting emails, start a weekly email for that page. |
 | 9 | Review again. If all 3 pages held 4 posts a week, create Sports and Politics. If not, hold and fix the cadence first. |
-| 10 to 13 | Turn on SHEET (in football season) and BRIEF. Apply for Gifts on any page past 500 followers. First affiliate links live on Business and History. |
+| 10 to 13 | Try a giveaway post on any page where a post clearly earned one. Apply for Gifts on any page past 500 followers. First affiliate links live on Business and History. |
 
 **Milestones by day 90:** Business 1,000+ followers and 200+ email signups;
 Hip hop 1,000+ followers; History 500+; Sports and Politics launched with
@@ -252,17 +254,23 @@ Hip hop 1,000+ followers; History 500+; Sports and Politics launched with
 | Bonuses | Invite only |
 
 Affiliate links, sponsorships and your own products have no follower
-minimum, which is why the email list from each lead magnet matters more
-than any Instagram payout.
+minimum. Emails collected through giveaway posts are an asset Instagram
+can't take away, so use giveaways on the posts that earn them.
 
 ---
 
-## 8. What the comment-to-DM workflow needs for five pages
+## 8. How giveaways work
 
-Each page is a separate Instagram account with its own access token. The
-current workflow sends from one account. Once the accounts exist, it
-needs one route per account (one token each) and the new keywords:
-PROMPTS, CRATE, VAULT, SHEET, BRIEF, plus RAKIM on the agency page.
+- Giveaways are switched on per post, not per page. Most posts won't have one.
+- To run one: open the **IG Giveaways** data table in n8n, add a row (keyword,
+  page, DM text) or reuse one, and set **active** to true. End the post with
+  "Comment [KEYWORD] and I'll DM it to you."
+- When the giveaway is done, set **active** to false. Nothing else changes.
+- Use a keyword unique to that giveaway (CRATE, VAULT) so ordinary comments
+  don't trigger it. Fill in **ig_account_id** to lock a keyword to one page.
+- Each page needs its own sending route in the workflow (one access token per
+  account). Business is set up first; the others get added as each account
+  is created. A comment for a page with no route is logged as not sent.
 
 ---
 
