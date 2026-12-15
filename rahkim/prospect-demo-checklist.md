@@ -1,4 +1,4 @@
-# Rakim: 5-minute prospect demo checklist
+# Rahkim: 5-minute prospect demo checklist
 
 Use this before every pitch so the prospect texts "their own" assistant.
 
@@ -6,12 +6,12 @@ Use this before every pitch so the prospect texts "their own" assistant.
 
 1. **Pick the demo agent** for their industry in n8n (Personal project, Agents):
    - Dental: Dental Front Desk Demo (published)
-   - HVAC and plumbing: Rakim Demo - HVAC and Plumbing
-   - Med spa: Rakim Demo - Med Spa
-   - Chiropractic and PT: Rakim Demo - Chiropractic and PT
-   - Vet clinic: Rakim Demo - Vet Clinic
-   - Property management: Rakim Demo - Property Management
-   - Injury law intake: Rakim Demo - Injury Law Intake
+   - HVAC and plumbing: Rahkim Demo - HVAC and Plumbing
+   - Med spa: Rahkim Demo - Med Spa
+   - Chiropractic and PT: Rahkim Demo - Chiropractic and PT
+   - Vet clinic: Rahkim Demo - Vet Clinic
+   - Property management: Rahkim Demo - Property Management
+   - Injury law intake: Rahkim Demo - Injury Law Intake
 2. **Pull their public facts** from their website or Google listing: business name, hours, top 4 to 6 services, address, main phone, and one or two things people ask about (new patients, service area, free consults).
 3. **Edit only the BUSINESS FACTS block** in the agent's instructions. Never touch CORE RULES.
    - Also update the phone number in core rule 6 (the STOP reply).
@@ -37,11 +37,13 @@ Use this before every pitch so the prospect texts "their own" assistant.
 
 ## Going live for a signed client
 
-1. Copy **Rakim Master Template** (never edit the template itself).
-2. Fill in BUSINESS FACTS and INDUSTRY RULES from the matching demo.
+1. Copy **Rahkim Master Template** (never edit the template itself).
+2. Fill in BUSINESS FACTS and INDUSTRY RULES from the matching demo, or from
+   `industry-rules.md` for a new industry. Fill or delete each EXTRA JOBS line.
+   Set alert_office sendTo to the office's email.
 3. Create a new data table "Requests - [Client]" and point log_request at it.
 4. Replace get_open_slots with their real calendar, or keep the request log and let the front desk book by hand.
 5. Set the monthly budget and per-conversation cap for that client.
-6. Run the full test set: booking, emergency, STOP, hijack attempt, and two separate chats to confirm no details carry over.
+6. Run the full test set in `test-set.md` and record pass or fail for each line.
 7. Confirm a HIPAA BAA is in place for health clients before real patient texts flow.
 8. Connect the texting number, then publish only with the client's go-ahead.
