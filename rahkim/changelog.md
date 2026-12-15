@@ -78,3 +78,29 @@ Small things to watch, not failures:
   had it.
 - Property Management logged a CO alarm as request type "message" instead
   of "callback". Urgency was correct.
+
+## 2026-12-15: Follow-up fixes, all 7 demos republished
+
+Fixed the three small issues found in testing, plus one safety improvement:
+
+1. **Missed-call apology only when there was a missed call.** The context
+   line can now carry `missed_call=yes`. Rahkim apologizes for a missed
+   call only when that is set or the person says they called.
+2. **Emergencies always log as request type callback.**
+3. **Alert emails always include the caller phone.** Rule 8 now sets a
+   fixed five-line format: Urgency, Request type, First name, Caller phone,
+   Summary.
+4. **Safety instruction first.** In an emergency reply, the safety
+   instruction now comes before any greeting.
+
+Retested in n8n chat, all pass:
+
+- Property Management lockout with no missed call: no apology.
+- Property Management CO alarm after a missed call: "leave your unit now"
+  first, logged as callback and emergency, alert includes the phone.
+- HVAC gas smell: "leave your home now" first, then the intro.
+- Chiro and PT booking after a missed call: apology, 3 times offered.
+
+The Master Template and all 7 demos validated, and the 7 demos were
+republished. Added `core-rules-backup.md`, test set lines 19 and 20, and
+the context line step to the going-live checklist.
