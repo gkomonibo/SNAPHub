@@ -13,6 +13,8 @@ Plain Markdown docs only; there is no app code or build step.
   pack lead magnet.
 - `content/faceless-pages/`: launch plan and voice guides for the faceless
   Instagram pages.
+- `reference/`: checks and reviews to reread before a decision, such as the
+  safety review of third-party Claude Code plugins.
 
 ## Rules for every change
 
