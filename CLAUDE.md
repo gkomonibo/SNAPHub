@@ -8,7 +8,7 @@ Plain Markdown docs only; there is no app code or build step.
 - `rahkim/`: Rahkim, the SMS front-desk agent sold to small businesses.
   The agents themselves live in n8n (project "Personal", Agents). This
   folder holds the playbooks around them: demo checklist, industry rules
-  library, test set and changelog.
+  library, test set, changelog and a backup copy of the core rules.
 - `content/comment-to-dm/`: Instagram comment-to-DM carousels and the prompt
   pack lead magnet.
 - `content/faceless-pages/`: launch plan and voice guides for the faceless
