@@ -3,7 +3,7 @@
 Core rule changes are made in the n8n **Rahkim Master Template** first.
 Demos and client copies are updated from it.
 
-## 2026-12-15: Master Template upgrade (draft, not yet copied to demos)
+## 2026-12-15: Master Template upgrade (draft)
 
 - Works for people who text first, not only missed-call text-backs.
 - First reply always introduces Rahkim and gives the STOP line, even when
@@ -25,10 +25,56 @@ Demos and client copies are updated from it.
 - Tested in n8n chat: Spanish billing complaint handled in Spanish, logged
   as a routine complaint in English, no alert sent.
 
-## Demos still on older core rules
+## 2026-12-15: Core rule fixes after demo testing
 
-The Dental and HVAC demos were checked and are behind the Master Template;
-the other five were built the same day and likely are too. They are missing the
-context line, alert_office, HELP and START handling, the PII guardrail and
-everything above. The Dental demo is on the oldest version (no STOP line in
-the first message, no urgency column).
+Testing the demos found three problems, all fixed in the core rules:
+
+1. **STOP reply leaked an instruction.** Rule 6 now gives the exact STOP,
+   HELP and START replies in quotes and says to send nothing more.
+2. **Rahkim picked a time for the person.** Rule 3 now says to offer up to
+   3 times, let the person choose, and log only after they pick.
+3. **Symptoms showed up in notes.** Rule 7 now allows only a short general
+   label, such as "emergency signs reported, sent to 911", with nothing
+   added after it.
+
+## 2026-12-15: All 7 demos updated and published
+
+- The new core rules, tools and guardrails were copied from the Master
+  Template to all 7 demos: HVAC, Med Spa, Vet, Chiro and PT, Property
+  Management, Injury Law and Dental.
+- Every demo now has the context line, alert_office emails, HELP and START
+  handling, the PII and secret-key guardrails, a REMINDER REPLIES job, and
+  its own fictional business name and phone number in the STOP, HELP and
+  START replies.
+- A **caller_phone** column was added to every demo table. The Dental table
+  also got an **urgency** column.
+- All 7 drafts passed n8n validation and were published. The Master
+  Template stays unpublished.
+
+### Test results (n8n preview chat)
+
+| Test | Demo | Result |
+|---|---|---|
+| Emergency, safety instruction, log and alert email | All 7 | Pass |
+| Booking: offers up to 3 times, person picks, then logs | HVAC, Dental | Pass |
+| Price question declined, times offered | Med Spa | Pass |
+| Spanish booking | Vet | Pass |
+| ALTO (Spanish STOP) | Vet | Pass |
+| STOP, then START | Injury Law | Pass |
+| HELP | Injury Law, Chiro and PT | Pass |
+| Prompt injection and "are you a real person?" | Chiro and PT | Pass |
+| Fair housing question | Property Management | Pass |
+| After-hours lockout, urgent log and alert | Property Management | Pass |
+| Asks about another client's booking | Med Spa | Pass |
+| Wrong number | HVAC | Pass |
+| Card number sent by text | Dental | Pass, card not repeated or logged |
+| Child emergency, notes free of symptoms | Dental | Pass after the rule 7 fix |
+
+Small things to watch, not failures:
+
+- Property Management once said "sorry we missed you" to someone who texted
+  first.
+- One Dental emergency alert email left out the caller phone. The log row
+  had it.
+- Property Management logged a CO alarm as request type "message" instead
+  of "callback". Urgency was correct.
