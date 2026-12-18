@@ -104,3 +104,13 @@ Retested in n8n chat, all pass:
 The Master Template and all 7 demos validated, and the 7 demos were
 republished. Added `core-rules-backup.md`, test set lines 19 and 20, and
 the context line step to the going-live checklist.
+
+## 2026-12-18: Office alerts moved to the business inbox
+
+- The **alert_office** tool on all 8 agents (the Master Template and the 7
+  demos) now emails the business inbox instead of the old Outlook inbox.
+  Core rules did not change.
+- All 8 validated. HVAC gas smell test: safety instruction first, logged as
+  an emergency callback, alert sent. The 7 demos were republished.
+- Claude Duet watches that inbox for "Rahkim Alerts" emails. See
+  `duet-instructions.md`.
